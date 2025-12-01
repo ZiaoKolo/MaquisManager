@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs principales -->
+    <color name="primary">#E75A27</color>
+    <color name="primary_dark">#C74A1F</color>
+    <color name="primary_light">#FF6D3A</color>
+
+    <!-- Backgrounds -->
+    <color name="background_light">#F8F6F6</color>
+    <color name="background_dark">#211511</color>
+
+    <!-- Text colors -->
+    <color name="text_primary">#CC000000</color>
+    <color name="text_secondary">#99000000</color>
+    <color name="text_hint">#66000000</color>
+
+    <!-- Autres couleurs -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="error">#D32F2F</color>
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <!-- Couleurs principales -->
+    <color name="accent">#FF9800</color>
+
+    <!-- Couleurs de fond -->
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Couleurs pour les stocks -->
+    <color name="stock_bon">#4CAF50</color>
+    <color name="stock_moyen">#FF9800</color>
+    <color name="stock_critique">#F44336</color>
+
+
+
+    <!-- Couleurs de bordure -->
+    <color name="border">#E0E0E0</color>
+    <color name="divider">#EEEEEE</color>
+
+    <!-- Couleurs d'état -->
+    <color name="info">#2196F3</color>
+
+    <!-- Couleurs spécifiques -->
+    <color name="status_critique_bg">#FFEBEE</color>
+    <color name="status_critique_text">#C62828</color>
+    <color name="status_bas_bg">#FFF8E1</color>
+    <color name="status_bas_text">#F57C00</color>
+
+    <!-- Couleurs de transparence -->
+    <color name="black_overlay">#66000000</color>
+    <!-- Couleur principale (orange de la maquette) -->
+
+
+    <!-- Couleurs de fond -->
+
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Couleurs de texte -->
+
+    <!-- Couleurs pour les icônes -->
+    <color name="icon_orange_bg">#FFF3E0</color>
+    <color name="icon_orange">#FF8A65</color>
+    <color name="icon_green_bg">#E8F5E9</color>
+    <color name="icon_green">#66BB6A</color>
+
+    <!-- Couleurs pour les barres du graphique -->
+    <color name="bar_pink">#FFB3BA</color>
+    <color name="bar_pink_light">#FFCDD2</color>
+
+    <!-- Couleur d'alerte -->
+    <color name="alert_red">#FF5252</color>
+    <color name="alert_bg">#FFEBEE</color>
+
+</resources>

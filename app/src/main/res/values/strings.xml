@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">app maquis</string>
+    <string name="vente">Vente</string>
+    <string name="stock">Stock</string>
+    <string name="historique">Historique</string>
+    <string name="tableau_de_bord">Tableau de bord</string>
+</resources>

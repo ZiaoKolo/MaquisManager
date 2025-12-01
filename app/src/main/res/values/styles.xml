@@ -1,0 +1,8 @@
+<!-- app/src/main/res/values/styles.xml -->
+<!-- Ajouter ces styles au fichier existant -->
+<resources>
+    <style name="CircleImageView">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>
